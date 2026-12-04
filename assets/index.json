@@ -1,0 +1,41 @@
+{
+  "schema": "lunatalk.assets.v1",
+  "assets": [
+    {
+      "id": "tsc.map.1",
+      "project": "tsc",
+      "role": "unknown",
+      "path": "tsc/maps/98576F84-2D05-4882-9C10-61C06648E45A.png",
+      "blobSha": "c0edd31d56768063d5cda2cd3646008d4eaaf30d",
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/tsc/maps/98576F84-2D05-4882-9C10-61C06648E45A.png",
+      "verified": "metadata-only"
+    },
+    {
+      "id": "tsc.map.2",
+      "project": "tsc",
+      "role": "unknown",
+      "path": "tsc/maps/AC64B668-A7CC-45B0-8859-98A790CF4C7E.png",
+      "blobSha": "889a157f93264ea9bf865a29b5b2f08326a3ff0e",
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/tsc/maps/AC64B668-A7CC-45B0-8859-98A790CF4C7E.png",
+      "verified": "metadata-only"
+    },
+    {
+      "id": "tsc.map.3",
+      "project": "tsc",
+      "role": "unknown",
+      "path": "tsc/maps/BFCD3068-0978-4AF7-9B55-C18AA863C3DE.png",
+      "blobSha": "82a3b237508f19a2c5f375bb5ac78f529ea30c72",
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/tsc/maps/BFCD3068-0978-4AF7-9B55-C18AA863C3DE.png",
+      "verified": "metadata-only"
+    },
+    {
+      "id": "tsc.map.4",
+      "project": "tsc",
+      "role": "unknown",
+      "path": "tsc/maps/C82D96A0-1DB2-4198-8AE2-925DCA4BE6AE.png",
+      "blobSha": "d6696e3ceb91d3cc794098f17ba6db934d1d3b97",
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/tsc/maps/C82D96A0-1DB2-4198-8AE2-925DCA4BE6AE.png",
+      "verified": "metadata-only"
+    }
+  ]
+}
