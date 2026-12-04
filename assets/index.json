@@ -36,6 +36,19 @@
       "blobSha": "d6696e3ceb91d3cc794098f17ba6db934d1d3b97",
       "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/tsc/maps/C82D96A0-1DB2-4198-8AE2-925DCA4BE6AE.png",
       "verified": "metadata-only"
+    },
+    {
+      "id": "lab.icon.violet-gem.v1",
+      "project": "lab",
+      "role": "icon",
+      "path": "assets/lab/lunatalk-violet-gem.webp",
+      "blobSha": "54880c3f1102696178a726325b7df63f1b2cc5da",
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/assets/lab/lunatalk-violet-gem.webp",
+      "width": 128,
+      "height": 128,
+      "bytes": 2252,
+      "sha256": "295fcff81b2d53dfc1a56e71b639dd1fff2b8454b8d31bf2bcd153032a93aa26",
+      "verified": "metadata-only"
     }
   ]
 }
