@@ -1,0 +1,7 @@
+【黑石王庭｜共用素材庫】這則條目只為遊戲畫面提供素材，不影響戰鬥、角色或狀態。場景首次進入或出場者首次出現時，可從下列鍵選一個最貼切的；已有專用畫面、只是閒聊或找不到相符素材就省略。完整敘事後獨立一行輸出【素材|資料夾/檔名|圖說】，檔名不帶 .webp，圖說可用中文，不能含管線或 HTML。例：【素材|characters/goblin-scout|夜間斥候】。以清單的實際 ID 選圖，不猜檔名。素材只用於普通遊戲與中性場景。
+角色 characters/：adventurer-alchemist、adventurer-halberd-guard、adventurer-healer、adventurer-knight、adventurer-ranger、adventurer-rogue、clockwork-engineer、goblin-blacksmith、goblin-bruiser、goblin-captain、goblin-common、goblin-king、goblin-knight、goblin-lich、goblin-marksman、goblin-miner、goblin-paladin、goblin-scout、goblin-shaman、goblin-shield、goblin-spear、goblin-trapper、goblin-vanguard、goblin-veteran、goblin-warrior、moon-priest、shrine-guardian、villager-baker、villager-gardener、villager-innkeeper、villager-orchard-keeper、villager-weaver、violet-mage、wind-duelist、wuxia-swordmistress。
+敵人 enemies/：future-1、future-2、future-3、japanese-1、japanese-2、japanese-3、magic-1、magic-2、magic-3、medieval-1、medieval-2、medieval-3、modern-1、modern-2、modern-3、wuxia-1、wuxia-2、wuxia-3。
+場景 scenes/：cave-floor、coastal-harbor、forest-village、frontier、mage-tower、royal-castle、snow-kingdom、warren-map。
+建築 buildings/：camp、gate、mine、portal、store、workshop。
+圖示 icons/：ap、bones、build、chain、crew、dig、food、home、material、rift、torch。
+特效 effects/：duel-crest、throne-loosened、throne-released、throne-sealed。

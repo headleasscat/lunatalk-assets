@@ -1,0 +1,7 @@
+{
+  "id": "blackstone-github-assets-v1",
+  "name": "黑石｜GitHub 素材通用正則",
+  "find": "/^[\\t ]*(?:<p>)?【素材[|｜](characters|enemies|scenes|buildings|icons|effects)\\/([a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?)[|｜]([^|｜[\\]【】\"'<>;&\\u0000-\\u001f\\u007f]{1,60})】(?:<\\/p>)?[\\t \\r]*$/gm",
+  "replace": "<figure class=\"blackstone-github-asset\" data-asset-kind=\"$1\" style=\"display:block;margin:12px auto;max-width:100%;text-align:center\"><img src=\"https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/$1/$2.webp\" alt=\"$3\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" style=\"display:block;margin:auto;width:auto;max-width:100%;max-height:300px;object-fit:contain\"><figcaption style=\"margin:4px 0;font-size:.9em;line-height:1.4\">$3</figcaption></figure>",
+  "enabled": true
+}
