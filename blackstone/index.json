@@ -578,6 +578,26 @@
       "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/characters/moon-priest.webp"
     },
     {
+      "id": "blackstone.characters.npc-snow-queen.v1",
+      "key": "characters/npc-snow-queen",
+      "project": "blackstone",
+      "role": "characters",
+      "label": "冰雪女王",
+      "path": "blackstone/characters/npc-snow-queen.webp",
+      "mime": "image/webp",
+      "width": 68,
+      "height": 85,
+      "frames": 1,
+      "bytes": 3110,
+      "sha256": "e9bcc6f0a23580c4303f665f221fd495a56a127401093145db9613b4ef8896b2",
+      "blobSha": "d8be69a858c9540292ec74029ea85ba246ce6a6a",
+      "alpha": true,
+      "verified": "metadata-only",
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/characters/npc-snow-queen.webp",
+      "collection": "named",
+      "source": "blackstone-character-art-v74"
+    },
+    {
       "id": "blackstone.characters.shrine-guardian.v1",
       "key": "characters/shrine-guardian",
       "project": "blackstone",
@@ -738,6 +758,24 @@
       "alpha": true,
       "verified": "renderable",
       "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/characters/wuxia-swordmistress.webp"
+    },
+    {
+      "id": "blackstone.effects.duel-crest.v1",
+      "key": "effects/duel-crest",
+      "project": "blackstone",
+      "role": "effects",
+      "path": "blackstone/effects/duel-crest.webp",
+      "label": "黑金對陣戰紋",
+      "mime": "image/webp",
+      "verified": "renderable",
+      "width": 210,
+      "height": 315,
+      "bytes": 16304,
+      "sha256": "e42dca7106f47ece2729d40cab95f6e00c1260a76ee8153fee089c7e79decdee",
+      "blobSha": "2ab956880ee081ff395ad66eb3f1ab403ca26972",
+      "alpha": true,
+      "frames": 1,
+      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/effects/duel-crest.webp"
     },
     {
       "id": "blackstone.effects.throne-loosened.v1",
@@ -1458,24 +1496,6 @@
       "alpha": false,
       "verified": "renderable",
       "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/scenes/warren-map.webp"
-    },
-    {
-      "id": "blackstone.effects.duel-crest.v1",
-      "key": "effects/duel-crest",
-      "project": "blackstone",
-      "role": "effects",
-      "path": "blackstone/effects/duel-crest.webp",
-      "label": "黑金對陣戰紋",
-      "mime": "image/webp",
-      "verified": "renderable",
-      "width": 210,
-      "height": 315,
-      "bytes": 16304,
-      "sha256": "e42dca7106f47ece2729d40cab95f6e00c1260a76ee8153fee089c7e79decdee",
-      "blobSha": "2ab956880ee081ff395ad66eb3f1ab403ca26972",
-      "alpha": true,
-      "frames": 1,
-      "url": "https://raw.githubusercontent.com/headleasscat/lunatalk-assets/main/blackstone/effects/duel-crest.webp"
     }
   ]
 }
