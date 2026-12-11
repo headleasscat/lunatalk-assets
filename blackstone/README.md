@@ -2,7 +2,7 @@
 
 | 類別 | 目錄 | 放什麼 |
 | --- | --- | --- |
-| 角色 | [characters](characters) | 哥布林、成人村民、冒險者、原創人物 |
+| 角色 | [characters](characters) | 哥布林、村民、冒險者、原創人物 |
 | 敵人 | [enemies](enemies) | 可供不同世界使用的敵方立繪 |
 | 場景 | [scenes](scenes) | 地圖、背景、地景 |
 | 建築 | [buildings](buildings) | 營地、入口、工坊等設施 |
